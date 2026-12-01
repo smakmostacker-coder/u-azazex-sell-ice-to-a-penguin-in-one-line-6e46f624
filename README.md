@@ -1,7 +1,8 @@
 # Sell Ice to a Penguin in One Line
 
-One sharp, funny sales pitch — a penguin who already lives on the stuff
-gets told to stop renting and buy the good ice for once.
+One sharp, funny sales pitch — the penguin is the world's only
+belly-first ice tester, so the sale is "stop sliding on the free stuff
+and buy the cube that deserves your waddle".
 
 [![u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624 bounty](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/smakmostacker-coder/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
@@ -11,12 +12,14 @@ Bounty page: https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-
 
 ## The line
 
-> You already live on it, slide on it, and nap on it — so stop renting the cheap stuff and buy the one cube with a deed, a view, and no landlord.
+> You're the only shopper who test-drives ice belly-first every single day, so stop sliding on the free stuff and buy the cube that finally deserves your waddle.
 
-143 characters, one sentence, one line. The take: the penguin already lives,
-slides and naps on ice, so the pitch flips the sale from "do you want ice?"
-to "stop renting the cheap stuff and own the good cube" — ownership pride,
-a deed and a view, and no landlord, with no snow, cold or fish joke in sight.
+159 characters, one sentence, one line. The take: the penguin
+test-drives ice belly-first every day, so he is the expert — and the
+pitch flips the sale from "do you want ice?" to "stop sliding on the
+free stuff and buy the cube that deserves your waddle" — expert
+endorsement as the reason to buy, with no snow, cold or fish joke
+in sight.
 
 ## How it runs
 
